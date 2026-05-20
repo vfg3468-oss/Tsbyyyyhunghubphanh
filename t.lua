@@ -8,5 +8,5 @@ task.spawn(function()
 end)
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/vfg3468-oss/H-ngling/blob/main/t.lua"))()
+    loadstring(game:HttpGet("https://github.com/vfg3468-oss/Fling/blob/main/t.lua"))()
 end)
